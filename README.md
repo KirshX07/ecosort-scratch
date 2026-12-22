@@ -18,7 +18,7 @@ Game edukasi interaktif berbasis **Scratch 3** tentang pemilahan sampah **organi
 
 ## Cara Menjalankan
 
-1. Unduh file `faiz_nugraha_fixed.sb3` dari repositori ini.
+1. Unduh file `ecosort-scratch.sb3` dari repositori ini.
 2. Buka [Scratch](https://scratch.mit.edu/projects/editor/) atau [TurboWarp](https://turbowarp.org/editor).
-3. Pilih **File → Load from your computer**, lalu pilih `faiz_nugraha_fixed.sb3`.
+3. Pilih **File → Load from your computer**, lalu pilih `ecosort-scratch.sb3`.
 4. Klik bendera hijau (**Green Flag**), lalu klik tombol **START** untuk mulai bermain.
